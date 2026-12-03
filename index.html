@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210d1a">
+  <title>For Priyanshi ❤️ | Ankit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+<!-- ROYAL ROMANTIC OPENING GATE -->
+<div id="loveGate" class="love-gate">
+
+  <div class="royal-frame">
+    <div class="royal-arch">
+      <div class="crown">♛</div>
+      <div class="arch-title">FOR MY PRIYANSHI ❤️</div>
+    </div>
+
+    <div class="royal-pillars">
+      <div class="pillar">
+        <span>🏮</span>
+        <span class="pillar-rose">🌹</span>
+      </div>
+
+      <div class="pillar">
+        <span>🏮</span>
+        <span class="pillar-rose">🌹</span>
+      </div>
+    </div>
+
+    <div class="gate-doors">
+      <div class="gate-door gate-left">
+        <span class="door-heart">♥</span>
+        <span class="door-ornament">✧ ❀ ✧</span>
+        <span class="door-design">❧</span>
+      </div>
+
+      <div class="gate-door gate-right">
+        <span class="door-heart">♥</span>
+        <span class="door-ornament">✧ ❀ ✧</span>
+        <span class="door-design">❧</span>
+      </div>
+    </div>
+
+    <div class="gate-roses left-roses">🌹🌹🌹<br>🌹🌹🌹</div>
+    <div class="gate-roses right-roses">🌹🌹🌹<br>🌹🌹🌹</div>
+
+    <div class="gate-content">
+      <div class="gate-heart">♥</div>
+      <p class="gate-small">A SECRET WORLD MADE WITH LOVE</p>
+
+      <h1>My Dearest Priyanshi</h1>
+
+      <p class="gate-message">
+        Babu, tumhare liye ek khoobsurat duniya sajayi hai...
+        Kya tum ismein aana chahogi?
+      </p>
+
+      <button class="gate-open-btn" onclick="openLoveGate()">
+        TOUCH TO OPEN ❤️
+      </button>
+
+      <p class="gate-bottom">
+        With endless love, Ankit Kumar ❤️
+      </p>
+    </div>
+  </div>
+</div>
+
+<audio id="music" preload="auto"></audio>
+<audio id="voice" src="assets/ankit-voice.mp3"></audio>
+
+<div class="music-player">
+  <div class="music-info">
+    <span class="music-icon">🎵</span>
+    <div>
+      <h3>Our Love Playlist ❤️</h3>
+      <p id="songName">Romantic Songs Mix</p>
+    </div>
+  </div>
+
+  <div class="music-controls">
+    <button onclick="previousSong()">⏮</button>
+    <button id="musicToggle" onclick="toggleMusic()">▶</button>
+    <button onclick="nextSong()">⏭</button>
+  </div>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+</div>
+
+
+  <!-- 1. SECRET LETTER COVER -->
+  <section class="scene active" id="scene0">
+    <div class="stars"></div>
+    <div class="envelope" onclick="startStory()">
+      <div class="wax">❤</div>
+      <div class="envelope-icon">✉</div>
+    </div>
+    <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+    <h1>My Dearest Priyanshi</h1>
+    <p class="intro">Someone has created a little world just for you...</p>
+    <button class="main-btn" onclick="startStory()">Open Your Surprise ♡</button>
+    <p class="small">With love, Ankit Kumar</p>
+  </section>
+
+  <!-- 2. WELCOME -->
+  <section class="scene" id="scene1">
+    <p class="eyebrow">THIS IS NOT JUST A WEBSITE</p>
+    <h1>It's Our Little World ❤️</h1>
+    <p>
+      BABU, JANEMAN, DEAR...<br>
+      Aaj tumhare liye kuch special banaya hai.
+      Is chhoti si duniya mein har lafz, har dhadkan
+      aur har surprise sirf tumhare naam hai.
+    </p>
+    <div class="heart-big">♥</div>
+    <button class="main-btn" onclick="nextScene()">Let's Begin ✨</button>
+  </section>
+
+  <!-- 3. OUR STORY -->
+  <section class="scene" id="scene2">
+    <p class="eyebrow">CHAPTER 01 · HOW IT BEGAN</p>
+    <h1>One Little Hello...</h1>
+    <div class="story-card">
+      <div class="timeline">✦</div>
+      <h2>It Started on Snapchat</h2>
+      <p>
+        21 February... ❤️
+
+Wahi din tha jab Snapchat par tumse pehli baar mulaqat hui. Tab nahi pata tha ki ek chhoti si online hello meri zindagi ki itni khoobsurat kahani ban jayegi.
+
+Shuruaat ek simple friendship se hui, phir dheere-dheere hum best friends ban gaye. Ek doosre ki baatein, care aur woh chhoti-chhoti nok-jhok... pata hi nahi chala kab dosti pyaar mein badal gayi.
+
+Aur phir tum meri girlfriend hi nahi, meri sabse khaas insaan ban gayi. ❤️
+
+21 February se shuru hui ye kahani, ab meri zindagi ka sabse khoobsurat hissa hai.
+      </p>
+    </div>
+    <p class="quote">
+      "Kabhi-kabhi ek anjaan notification bhi
+      zindagi ka sabse pyaara ehsaas ban jaata hai."
+    </p>
+    <button class="main-btn" onclick="nextScene()">Continue Our Story →</button>
+  </section>
+
+  <!-- 4. DISTANCE & FUTURE MEMORIES -->
+  <section class="scene" id="scene3">
+    <p class="eyebrow">CHAPTER 02 · A MEETING YET TO COME</p>
+    <h1>Abhi Mulaqat Baaki Hai...</h1>
+    <div class="moon">☾</div>
+    <p>
+      Babu, hum abhi tak saamne se mile nahi hain.
+      Abhi haathon mein haath lena baaki hai,
+      saath baithkar muskurana baaki hai,
+      aur bahut saari khoobsurat yaadein banana baaki hain.
+    </p>
+    <p class="quote">
+      "Faasle chahe jitne bhi hon,
+      kuch log dil ke bahut kareeb hote hain."
+    </p>
+    <button class="main-btn" onclick="nextScene()">Our Moments →</button>
+  </section>
+
+ 
+<!-- 5. PHOTO GALLERY -->
+<section class="scene" id="scene4">
+
+  <p class="eyebrow">CHAPTER 03 · YOUR BEAUTIFUL SMILE</p>
+
+  <h1>My Favourite Smile ❤️</h1>
+
+  <p class="gallery-intro">
+    Every picture of yours is a beautiful memory.
+  </p>
+
+  <label class="upload-btn">
+    <input type="file" id="photoInput" accept="image/*" multiple>
+    Choose Your Photos 📸
+  </label>
+
+  <div class="gallery-frame">
+    <div id="gallery" class="gallery">
+      <div class="photo-placeholder">
+        Your beautiful memories will appear here ♡
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery-controls">
+    <button class="small-btn" onclick="changePhoto(-1)">
+      ← Previous
+    </button>
+
+    <span id="photoCount">0 / 0</span>
+
+    <button class="small-btn" onclick="changePhoto(1)">
+      Next →
+    </button>
+  </div>
+
+  <p class="small">
+    Tumhari har smile mere liye special hai. 💗
+  </p>
+
+  <button class="main-btn" onclick="nextScene()">
+    A Little More Love →
+  </button>
+
+</section>
+
+  <!-- 6. SHAYARI -->
+  <section class="scene" id="scene5">
+    <p class="eyebrow">CHAPTER 04 · DIL SE</p>
+    <h1>Kuch Lafz Tumhare Naam...</h1>
+    <div class="shayari-card">
+      <span class="quote-mark">“</span>
+      <p id="shayariText"></p>
+      <span class="quote-mark">”</span>
+    </div>
+    <p id="shayariNumber" class="small"></p>
+    <button class="small-btn" onclick="nextShayari()">Next Shayari ♡</button>
+    <button class="main-btn" onclick="nextScene()">Dil Ki Awaaz →</button>
+  </section>
+
+
+  <!-- 7. A PROMISE FOR YOU -->
+  <section class="scene" id="scene6">
+    <p class="eyebrow">CHAPTER 05 · A PROMISE FROM MY HEART</p>
+    <h1>Ek Vaada Babu ❤️</h1>
+    <div class="heart-big">♥</div>
+    <div class="story-card">
+     
+<h2 class="promise-title">Mera Tumse Ek Vaada, Babu ❤️</h2>
+
+<p class="promise-text">
+  Main vaada karta hoon ki chahe zindagi mein kitni bhi
+  mushkilein aayein, main hamesha tumhara saath dene ki
+  koshish karunga.
+
+  Tumhari khushi meri khushi hogi, tumhari pareshani mein
+  tumhara sahara banunga. Main hamesha tumhari respect
+  karunga, tumhari feelings samjhunga aur tumhari smile
+  ki wajah banne ki koshish karunga.
+
+  Main ye bhi vaada karta hoon ki hamari dosti aur pyaar
+  ko hamesha sambhal kar rakhunga. Kyunki tum mere liye
+  sirf meri girlfriend nahi, meri best friend aur meri
+  zindagi ka bahut khoobsurat hissa ho.
+
+  Abhi hamari pehli mulaqat baaki hai, lekin jis din
+  tum mere saamne hogi, us din ye saare vaade aur bhi
+  khaas ho jayenge.
+
+  I LOVE YOU, MERI JAAN! ❤️
+</p>
+
+    </div>
+    <p class="quote">
+      "Abhi humari pehli mulaqat baaki hai,
+      lekin tumhare saath ek khoobsurat kal ka sapna tayaar hai." ❤️
+    </p>
+    <button class="main-btn" onclick="nextScene()">One Special Question →</button>
+  </section>
+
+
+<!-- 8. PROPOSALS -->
+<section class="scene" id="scene7">
+  <p class="eyebrow">CHAPTER 06 · SIX WAYS TO SAY I LOVE YOU</p>
+
+  <h1>Will You Be Mine? 💍</h1>
+  <p>Har proposal ke peeche ek hi dil hai — mera dil.</p>
+
+  <div class="proposal-photos">
+    <img
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600"
+      alt="Romantic flowers"
+    >
+    <img
+      src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600"
+      alt="Diamond engagement ring"
+    >
+  </div>
+
+  <div class="proposal-grid">
+    <button class="proposal" onclick="showProposal(0)">💗<br>Emotional</button>
+    <button class="proposal" onclick="showProposal(1)">🎬<br>Filmy</button>
+    <button class="proposal" onclick="showProposal(2)">🥰<br>Cute</button>
+    <button class="proposal" onclick="showProposal(3)">🌹<br>Forever</button>
+    <button class="proposal" onclick="showProposal(4)">✨<br>New Year</button>
+    <button class="proposal" onclick="showProposal(5)">💍<br>Surprise</button>
+  </div>
+
+  <div id="proposalMessage" class="proposal-message">
+    Choose any one proposal to reveal a message ❤️
+  </div>
+
+  <div class="final-proposal">
+    <h2>Ek sawaal hai meri jaan... ❤️</h2>
+    <p>Priyanshi, kya tum meri 2027 aur aane wali har kahani ka hissa banogi?</p>
+    <button class="main-btn" onclick="acceptProposal()">
+      YES, ALWAYS! ❤️
+    </button>
+    <p id="yesMessage"></p>
+  </div>
+
+  <button class="main-btn" onclick="nextScene()">Our 2027 Begins →</button>
+</section>
+
+   
+<!-- 9. NEW YEAR CELEBRATION -->
+<section class="scene" id="scene8">
+
+  <p class="eyebrow">CHAPTER 07 · OUR NEW BEGINNING</p>
+
+  <div class="year">2027</div>
+
+  <h1>Happy New Year, My Babu! ❤️</h1>
+
+  <p class="newyear-intro">
+    2026 ki sabse pyaari baat tum thi,
+    aur 2027 ki meri sabse khoobsurat wish bhi tum ho.
+    <br>
+    Naya saal, naye sapne aur ek doosre ke saath
+    ek khoobsurat kal ki umeed. ✨
+  </p>
+
+  <div class="newyear-photo">
+    <img
+      src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=900"
+      alt="Beautiful New Year fireworks"
+    >
+  </div>
+
+  <div class="newyear-message">
+    <h2>My 2027 Wish 💌</h2>
+    <p>
+      Is naye saal mein bas itni si dua hai,
+      tumhari har subah khushiyon se bhari ho,
+      tumhari har smile hamesha bani rahe,
+      aur hamari kahani har din aur khoobsurat ho.
+    </p>
+    <p>Happy New Year 2027, Priyanshi! ❤️</p>
+  </div>
+
+  <button class="main-btn" onclick="celebrate()">
+    Make a Wish ✨
+  </button>
+
+  <button class="small-btn" onclick="nextScene()">
+    One Last Surprise →
+  </button>
+
+</section>
+
+   
+<!-- 10. FINAL LOVE LETTER -->
+<section class="scene" id="scene9">
+
+  <p class="eyebrow">CHAPTER 08 · FROM MY HEART TO YOURS</p>
+
+  <div class="letter-icon">💌</div>
+
+  <h1>My Dearest Priyanshi ❤️</h1>
+
+  <p class="letter-subtitle">
+    A little letter for the most special person in my life.
+  </p>
+
+  <div class="letter">
+
+    <p class="letter-greeting">Dear Babu,</p>
+
+    <p>
+      Pata nahi kaise Snapchat par shuru hui ek chhoti si baat
+      mere liye itni khaas ban gayi. Tum meri zindagi ka
+      ek bahut khoobsurat hissa ban chuki ho.
+    </p>
+
+    <p>
+      Tumhara caring nature, tumhari sweetness aur tumhari
+      pyaari si smile mere chehre par bhi muskurahat le aati hai.
+      Main dil se tumhari bahut respect aur care karta hoon.
+    </p>
+
+    <p>
+      Hum abhi tak saamne se mile nahi hain. Lekin ek din
+      tumse milna, tumhare saath waqt bitana aur bahut saari
+      khoobsurat memories banana mera ek pyaara sa sapna hai.
+    </p>
+
+    <p>
+      Main perfect nahi hoon, par itna zaroor chahta hoon
+      ki tum hamesha khush raho. Jab bhi tumhe meri zaroorat ho,
+      main tumhare saath khada rahoon.
+    </p>
+
+    <p class="letter-highlight">
+      2027 mein meri sabse khoobsurat wish tum ho,
+      Babu. ❤️
+    </p>
+
+    <p>
+      I love you so much, meri jaan.
+      Hamesha muskurati rehna.
+    </p>
+
+    <p class="signature">
+      Forever yours,<br>
+      Ankit Kumar ❤️
+    </p>
+
+  </div>
+
+  <div class="heart-big">♥</div>
+
+  <h2 class="ending-line">Our Story Has Just Begun... ✨</h2>
+
+  <button class="main-btn" onclick="restartStory()">
+    Relive Our Love Story ↻
+  </button>
+
+  <p class="small">Made with endless love · New Year 2027</p>
+
+</section>
+
+  <div id="fireworks"></div>
+  <script src="script.js"></script>
+</body>
+</html>

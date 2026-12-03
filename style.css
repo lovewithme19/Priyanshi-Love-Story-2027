@@ -1,0 +1,2035 @@
+
+/* =========================================
+   PRIYANSHI & ANKIT
+   OUR NEW YEAR 2027 LOVE STORY
+   ROYAL MIDNIGHT CELEBRATION THEME
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --gold: #f5d58c;
+  --gold-light: #fff0c2;
+  --pink: #ff8eb8;
+  --rose: #d94d83;
+  --purple: #24133f;
+  --navy: #090e24;
+  --white: #fff7f1;
+}
+
+html {
+  min-height: 100%;
+  background: var(--navy);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: #090e24;
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ===== COMMON SCENE DESIGN ===== */
+
+.scene {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  padding: 85px 22px 55px;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 50% 0%, #49305f 0%, transparent 48%),
+    radial-gradient(ellipse at 10% 80%, #172a52 0%, transparent 45%),
+    linear-gradient(145deg, #090e24, #201332, #0b1028);
+}
+
+.scene.active {
+  display: flex !important;
+  animation: sceneEnter .8s ease both;
+}
+
+@keyframes sceneEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Starry sky behind every scene */
+.scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 10% 15%, #fff 90%, transparent),
+    radial-gradient(2px 2px at 25% 65%, #f5d58c 90%, transparent),
+    radial-gradient(3px 3px at 75% 20%, #fff 90%, transparent),
+    radial-gradient(2px 2px at 88% 75%, #ffd9ec 90%, transparent),
+    radial-gradient(2px 2px at 48% 42%, #fff 90%, transparent);
+  background-size: 280px 260px;
+  animation: starsDrift 28s linear infinite;
+}
+
+@keyframes starsDrift {
+  from { background-position: 0 0; }
+  to { background-position: 280px 260px; }
+}
+
+/* Different atmosphere for every chapter */
+
+#scene0 {
+  background:
+    radial-gradient(circle at 50% 30%, #73405e 0%, transparent 38%),
+    linear-gradient(145deg, #090b20, #29132e, #101b39);
+}
+
+#scene1 {
+  background:
+    radial-gradient(ellipse at 50% 10%, #82415f 0%, transparent 42%),
+    linear-gradient(135deg, #10112c, #32183b, #10172e);
+}
+
+#scene2 {
+  background:
+    radial-gradient(ellipse at 85% 20%, #6d477b 0%, transparent 35%),
+    linear-gradient(145deg, #0b1830, #24153d, #111329);
+}
+
+#scene3 {
+  background:
+    radial-gradient(ellipse at 20% 20%, #315477 0%, transparent 38%),
+    radial-gradient(ellipse at 85% 80%, #633c70 0%, transparent 40%),
+    linear-gradient(145deg, #09182e, #1c193e, #101027);
+}
+
+#scene4 {
+  background:
+    radial-gradient(ellipse at 50% 0%, #81405f 0%, transparent 42%),
+    linear-gradient(145deg, #130d29, #351b42, #11142d);
+}
+
+#scene5 {
+  background:
+    radial-gradient(ellipse at 50% 20%, #755080 0%, transparent 42%),
+    linear-gradient(145deg, #0d142c, #2c1943, #101128);
+}
+
+#scene6 {
+  background:
+    radial-gradient(ellipse at 50% 15%, #8a4568 0%, transparent 40%),
+    linear-gradient(145deg, #170d2b, #392044, #11142c);
+}
+
+#scene7 {
+  background:
+    radial-gradient(ellipse at 50% 15%, #a43d60 0%, transparent 38%),
+    radial-gradient(ellipse at 10% 90%, #52234d 0%, transparent 45%),
+    linear-gradient(145deg, #170a20, #35132f, #0d1029);
+}
+
+#scene8 {
+  background:
+    radial-gradient(ellipse at 50% 10%, #a7793b 0%, transparent 35%),
+    radial-gradient(ellipse at 15% 75%, #553b88 0%, transparent 40%),
+    linear-gradient(145deg, #080e28, #24183d, #11152e);
+}
+
+#scene9 {
+  background:
+    radial-gradient(ellipse at 50% 10%, #8e5368 0%, transparent 40%),
+    linear-gradient(145deg, #100d28, #351a3d, #0c142b);
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(38px, 7vw, 76px);
+  line-height: 1.08;
+  font-weight: 700;
+  color: var(--gold-light);
+  margin: 17px 0;
+  text-shadow:
+    0 0 12px #f5c87866,
+    0 0 35px #e9a3c255;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: var(--gold);
+  font-size: clamp(25px, 4vw, 38px);
+  margin: 15px 0;
+}
+
+p {
+  color: #f7e8f0;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 700px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.small {
+  color: #e3c3d6;
+  font-size: 13px;
+  margin: 14px 0;
+}
+
+.quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 21px;
+  font-style: italic;
+  color: #ffe0ed;
+  margin: 22px auto;
+}
+
+/* ===== BUTTONS ===== */
+
+.main-btn,
+.small-btn,
+.upload-btn {
+  display: inline-block;
+  border: 1px solid #f5d58c99;
+  border-radius: 50px;
+  padding: 13px 27px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+  background: linear-gradient(120deg, #b77a3e, #9c3c72, #663b83);
+  box-shadow:
+    0 8px 25px #0005,
+    0 0 18px #d88b9d33;
+  transition: .3s ease;
+  margin: 12px 5px;
+}
+
+.main-btn:hover,
+.small-btn:hover,
+.upload-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px #f5c87877;
+  border-color: var(--gold-light);
+}
+
+.small-btn {
+  padding: 10px 19px;
+  background: linear-gradient(120deg, #49305f, #852e65);
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ===== MUSIC AND PROGRESS ===== */
+
+.music-toggle {
+  position: fixed !important;
+  top: 17px !important;
+  right: 18px !important;
+  left: auto !important;
+  z-index: 10000 !important;
+  border: 1px solid #f5d58c99;
+  border-radius: 30px;
+  padding: 10px 17px;
+  color: white;
+  background: #211632dd;
+  backdrop-filter: blur(12px);
+  cursor: pointer;
+  box-shadow: 0 0 20px #d88b9d33;
+}
+
+.progress,
+.progress-container {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100%;
+  height: 5px;
+  z-index: 10001 !important;
+  background: #ffffff22;
+}
+
+#progressBar {
+  height: 100%;
+  width: 10%;
+  background: linear-gradient(90deg, #f5d58c, #ff8eb8, #f5d58c);
+  box-shadow: 0 0 15px #f5d58c;
+  transition: width .5s;
+}
+
+/* ===== ENVELOPE COVER ===== */
+
+.envelope {
+  width: 180px;
+  height: 120px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin: 25px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #e4a2ad, #8e315f);
+  box-shadow: 0 0 45px #ff9fc877;
+  animation: envelopeFloat 3s ease-in-out infinite;
+  cursor: pointer;
+}
+
+.envelope::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 90px solid transparent;
+  border-right: 90px solid transparent;
+  border-top: 70px solid #f1b7c5;
+}
+
+.envelope-icon {
+  font-size: 43px;
+  z-index: 2;
+  margin-top: 20px;
+}
+
+.wax {
+  position: absolute;
+  z-index: 3;
+  top: 50px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #a32450;
+  border: 2px solid var(--gold);
+}
+
+@keyframes envelopeFloat {
+  50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+/* ===== HEARTS AND ROMANTIC ELEMENTS ===== */
+
+.heart-big {
+  font-size: 68px;
+  color: #ff82ad;
+  margin: 20px;
+  filter: drop-shadow(0 0 18px #ff3d8a);
+  animation: heartbeat 1.7s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+
+.moon {
+  font-size: 68px;
+  margin: 15px;
+  filter: drop-shadow(0 0 25px #f5d58c);
+}
+
+/* ===== GLASS CARDS ===== */
+
+.story-card,
+.shayari-card,
+.letter,
+.proposal-message {
+  width: min(650px, 94%);
+  padding: 27px;
+  margin: 20px auto;
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    #ffffff19,
+    #ffffff08
+  );
+  border: 1px solid #f5d58c55;
+  box-shadow:
+    0 18px 55px #0005,
+    inset 0 0 25px #ffffff08;
+  backdrop-filter: blur(15px);
+}
+
+.timeline {
+  color: var(--gold);
+  font-size: 36px;
+}
+
+.quote-mark {
+  font-family: Georgia, serif;
+  color: var(--gold);
+  font-size: 48px;
+}
+
+.shayari-card p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(20px, 3vw, 25px);
+  font-weight: 600;
+  line-height: 1.8;
+  white-space: pre-line;
+  color: #fff0f6;
+}
+
+/* ===== PHOTO GALLERY ===== */
+
+#scene4 {
+  min-height: 100vh;
+  padding: 65px 15px 45px;
+  justify-content: center;
+}
+
+.gallery-intro {
+  margin: 8px 0 15px;
+}
+
+.upload-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-btn input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+
+.gallery-frame {
+  width: min(350px, 88vw);
+  height: min(40vh, 340px);
+  min-height: 220px;
+  padding: 7px;
+  margin: 15px auto;
+  flex-shrink: 0;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #f5d58c, #d45a9b, #9a6ac5);
+  box-shadow:
+    0 0 25px #f5d58c55,
+    0 15px 45px #0007;
+}
+
+.gallery {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 19px;
+  background: #110e25;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 17px;
+}
+
+.photo-placeholder {
+  color: #ffe5f0;
+  border: 1px dashed #f5d58c;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.gallery-controls {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  width: 100%;
+  margin: 10px auto 15px;
+}
+
+.gallery-controls .small-btn {
+  position: static !important;
+  display: inline-block !important;
+  visibility: visible !important;
+  padding: 10px 18px;
+}
+
+#photoCount {
+  min-width: 48px;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* ===== VOICE SECTION (kept compatible) ===== */
+
+.voice-icon {
+  font-size: 75px;
+  margin: 20px;
+  filter: drop-shadow(0 0 18px #ff8eb8);
+}
+
+/* ===== PROPOSAL SECTION ===== */
+
+#scene7 {
+  background:
+    radial-gradient(ellipse at 50% 20%, #a13c60 0%, transparent 40%),
+    radial-gradient(ellipse at 10% 90%, #5a285d 0%, transparent 45%),
+    linear-gradient(145deg, #160b25, #35142f, #11132c);
+}
+
+.proposal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(90px, 145px));
+  justify-content: center;
+  gap: 14px;
+  margin: 22px auto;
+}
+
+.proposal {
+  min-height: 90px;
+  padding: 15px 8px;
+  border: 1px solid #f5d58c99;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #ffffff1c, #ffffff08);
+  color: white;
+  font-size: 16px;
+  line-height: 1.8;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px #0004;
+  transition: .3s ease;
+}
+
+.proposal:hover {
+  transform: translateY(-6px) scale(1.04);
+  background: linear-gradient(145deg, #a33b68, #63346e);
+  box-shadow: 0 0 25px #ff8eb866;
+}
+
+.proposal-message {
+  min-height: 100px;
+  color: #fff0f5;
+  line-height: 1.9;
+}
+
+/* Rose decoration for proposal page */
+#scene7 .heart-big {
+  color: #ff719f;
+  filter: drop-shadow(0 0 20px #ff4c8c);
+}
+
+/* ===== NEW YEAR CELEBRATION ===== */
+
+#scene8 {
+  background:
+    radial-gradient(ellipse at 50% 15%, #b17b3c 0%, transparent 35%),
+    radial-gradient(ellipse at 20% 85%, #5b3a91 0%, transparent 45%),
+    linear-gradient(145deg, #070e26, #21143d, #0b142d);
+}
+
+.year {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(85px, 19vw, 165px);
+  font-weight: 700;
+  letter-spacing: 8px;
+  color: var(--gold-light);
+  text-shadow:
+    0 0 15px #f5d58c,
+    0 0 40px #e5a64d,
+    0 0 90px #df7e9d;
+  animation: yearGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes yearGlow {
+  from { transform: scale(1); }
+  to { transform: scale(1.04); }
+}
+
+/* Fireworks / celebration particles */
+#fireworks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.spark {
+  position: absolute;
+  font-size: 23px;
+  animation: sparkRise 3.5s ease-out forwards;
+}
+
+@keyframes sparkRise {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(.3) rotate(0deg);
+  }
+  20% { opacity: 1; }
+  100% {
+    opacity: 0;
+    transform: translateY(-75vh) scale(1.5) rotate(240deg);
+  }
+}
+
+/* ===== FINAL LOVE LETTER ===== */
+
+.letter {
+  text-align: left;
+  line-height: 2;
+  border-color: #f5d58c88;
+  background:
+    linear-gradient(135deg, #fff1dc18, #ffffff08);
+}
+
+.letter p {
+  margin: 12px 0;
+}
+
+.signature {
+  text-align: right;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 23px;
+  font-style: italic;
+}
+
+/* ===== PREVIOUS PAGE BUTTON ===== */
+
+.previous-page-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  padding: 11px 20px;
+  border: 1px solid #f5d58c88;
+  border-radius: 30px;
+  background: #211632e8;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  transition: .3s;
+}
+
+.previous-page-btn:hover {
+  background: #8c386b;
+  transform: translateY(-3px);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 600px) {
+  .scene {
+    padding: 75px 15px 35px;
+  }
+
+  h1 {
+    font-size: clamp(35px, 10vw, 52px);
+  }
+
+  p {
+    font-size: 15px;
+  }
+
+  .story-card,
+  .shayari-card,
+  .letter {
+    padding: 20px;
+  }
+
+  .gallery-frame {
+    width: min(330px, 88vw);
+    height: 340px;
+  }
+
+  .gallery-controls {
+    gap: 9px;
+  }
+
+  .gallery-controls .small-btn {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .proposal-grid {
+    grid-template-columns: repeat(2, minmax(105px, 140px));
+    gap: 10px;
+  }
+
+  .proposal {
+    min-height: 75px;
+    font-size: 14px;
+  }
+
+  .previous-page-btn {
+    bottom: 12px;
+    left: 12px;
+    padding: 9px 15px;
+  }
+
+  .year {
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-height: 700px) {
+  #scene4 .gallery-frame {
+    height: 32vh;
+    min-height: 190px;
+  }
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ===== ROMANTIC ROSE PETALS ===== */
+
+.scene {
+  position: relative;
+  isolation: isolate;
+}
+
+.petal-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.scene > :not(.petal-layer) {
+  position: relative;
+  z-index: 1;
+}
+
+.falling-petal {
+  position: absolute;
+  top: -60px;
+  animation: petalFall linear forwards;
+  opacity: 0;
+  filter: drop-shadow(0 0 8px rgba(255, 150, 190, .5));
+  will-change: transform;
+}
+
+@keyframes petalFall {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, -20px, 0) rotate(0deg);
+  }
+  12% {
+    opacity: .9;
+  }
+  50% {
+    transform: translate3d(65px, 50vh, 0) rotate(180deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-45px, 110vh, 0) rotate(420deg);
+  }
+}
+
+/* Soft floral glow */
+#scene7::after {
+  content: "🌹";
+  position: absolute;
+  right: 5%;
+  bottom: 8%;
+  font-size: 85px;
+  opacity: .22;
+  filter: drop-shadow(0 0 20px #ff668f);
+  z-index: 0;
+  pointer-events: none;
+}
+
+#scene7 h1 {
+  color: #ffe0e9;
+  text-shadow: 0 0 18px #ff4c83, 0 0 40px #ff4c83;
+}
+
+#scene8 h1 {
+  text-shadow: 0 0 20px #f5d58c, 0 0 55px #e9a64d;
+}
+
+/* ==================================
+   REAL ROMANTIC PHOTO BACKGROUNDS
+================================== */
+
+/* COVER: cinematic rose bouquet */
+#scene0 {
+  background:
+    linear-gradient(90deg,
+      rgba(12, 5, 20, .88),
+      rgba(35, 8, 29, .55),
+      rgba(12, 5, 20, .82)
+    ),
+    url("https://assets.eflorist.com/site/EF-13299/56568100-blogImage-011224195936.png")
+    center / cover no-repeat !important;
+}
+
+/* LOVE STORY: soft pink roses */
+#scene1,
+#scene2,
+#scene3 {
+  background:
+    linear-gradient(120deg,
+      rgba(13, 7, 25, .91),
+      rgba(57, 14, 48, .72),
+      rgba(13, 7, 25, .90)
+    ),
+    url("https://images.unsplash.com/photo-1695743692802-5b4e98705620?auto=format&fit=crop&w=1800&q=85")
+    center / cover fixed no-repeat !important;
+}
+
+/* PHOTO GALLERY: elegant dark floral background */
+#scene4 {
+  background:
+    linear-gradient(rgba(15, 7, 25, .90), rgba(22, 8, 29, .90)),
+    url("https://images.unsplash.com/photo-1695743692802-5b4e98705620?auto=format&fit=crop&w=1800&q=85")
+    center / cover no-repeat !important;
+}
+
+/* SHAYARI: candlelight rose atmosphere */
+#scene5,
+#scene6 {
+  background:
+    linear-gradient(rgba(18, 5, 22, .87), rgba(25, 8, 34, .88)),
+    url("https://assets.eflorist.com/site/EF-13299/56568100-blogImage-011224195936.png")
+    center / cover no-repeat !important;
+}
+
+/* PROPOSAL: actual ring and rose photograph */
+#scene7 {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(13, 5, 19, .96) 0%,
+      rgba(35, 8, 27, .83) 48%,
+      rgba(20, 5, 20, .30) 100%
+    ),
+    url("https://cdn.shopify.com/s/files/1/0274/5014/6891/files/A_beautiful_affordable_round_cut_diamond_engagement_ring..jpg?v=1707576786"),
+    url("https://assets.eflorist.com/site/EF-13299/56568100-blogImage-011224195936.png");
+
+  background-size: cover, min(42vw, 480px) auto, cover;
+  background-position: center, right 5% center, center;
+  background-repeat: no-repeat;
+}
+
+/* NEW YEAR 2027: real fireworks photograph */
+#scene8 {
+  background:
+    linear-gradient(
+      rgba(5, 8, 28, .40),
+      rgba(10, 7, 28, .70)
+    ),
+    url("https://assets.simpleviewinc.com/simpleview/image/upload/c_fill%2Cf_jpg%2Ch_854%2Cq_65%2Cw_640/v1/clients/alleganymd/Fireworks_stock_815d1702-8779-44e5-804e-0bad066e3c41.jpg")
+    center / cover no-repeat !important;
+}
+
+/* FINAL LETTER: luxury rose background */
+#scene9 {
+  background:
+    linear-gradient(rgba(15, 5, 20, .88), rgba(20, 6, 28, .91)),
+    url("https://assets.eflorist.com/site/EF-13299/56568100-blogImage-011224195936.png")
+    center / cover no-repeat !important;
+}
+
+/* Improve text visibility over photographs */
+.scene h1,
+.scene h2,
+.scene p {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .65);
+}
+
+.story-card,
+.shayari-card,
+.letter,
+.proposal-message {
+  background: rgba(20, 8, 29, .72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 210, 160, .45);
+}
+
+@media(max-width: 700px) {
+  #scene7 {
+    background-size: cover, 65% auto, cover;
+    background-position: center, right bottom, center;
+  }
+
+  #scene0,
+  #scene1,
+  #scene2,
+  #scene3,
+  #scene4,
+  #scene5,
+  #scene6,
+  #scene8,
+  #scene9 {
+    background-attachment: scroll;
+  }
+}
+
+/* =====================================
+   10 DIFFERENT PHOTO BACKGROUNDS
+   PRIYANSHI & ANKIT - 2027
+===================================== */
+
+/* PAGE 0 - Luxury red rose bouquet */
+#scene0 {
+  background:
+    linear-gradient(90deg, #100719dd, #18091b88, #100719dd),
+    url("https://assets.eflorist.com/site/EF-13299/56568100-blogImage-011224195936.png")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 1 - Romantic candlelight couple */
+#scene1 {
+  background:
+    linear-gradient(#10091dcc, #180b20cc),
+    url("https://lovechocolate.com.br/cdn/shop/articles/cartas-romanticas-casal-momentos-676.webp?v=1764255607&width=1100")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 2 - Snapchat / first online connection */
+#scene2 {
+  background:
+    linear-gradient(#10091dcc, #160b25cc),
+    url("https://messagedamour.fr/images/messages-amour-whatsapp-instagram-statuts-2026.webp")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 3 - Dreamy moonlight and stars */
+#scene3 {
+  background:
+    linear-gradient(#10091d99, #10091dcc),
+    url("https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/105b5361724835.5a78409f6fd05.jpg")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 4 - Grand red rose bouquet */
+#scene4 {
+  background:
+    linear-gradient(#100719cc, #18091dcc),
+    url("https://www.flowerartistanbul.com/wp-content/uploads/2025/02/101-Red-3.jpg")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 5 - Handwritten romantic letter */
+#scene5 {
+  background:
+    linear-gradient(#100719bb, #18091dcc),
+    url("https://www.revlox.com/content/images/size/w1200/2024/10/love-letters-reimagined.webp")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 6 - Romantic candlelit letter reading */
+#scene6 {
+  background:
+    linear-gradient(#100719bb, #18091dcc),
+    url("https://www.wishes-message.com/storage/612287/conversions/expressing-love-through-heartfelt-st-valentines-day-poems-full.webp")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 7 - Diamond ring proposal */
+#scene7 {
+  background:
+    linear-gradient(90deg, #100719ee 0%, #18091dcc 48%, #10071977 100%),
+    url("https://d35omnrtvqomev.cloudfront.net/photo/article/article_part/image_path_1/697770/e6b8a16604ed29b5d8d08414a14278.jpg")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 8 - Golden New Year fireworks */
+#scene8 {
+  background:
+    linear-gradient(#08091b77, #10071988),
+    url("https://cdn2.fptshop.com.vn/unsafe/800x0/stt_phao_hoa_ngay_cuoi_nam_2025_1_8837567eae.jpg")
+    center / cover no-repeat !important;
+}
+
+/* PAGE 9 - Special love letter envelope */
+#scene9 {
+  background:
+    linear-gradient(#100719bb, #18091dcc),
+    url("https://wallpapers.com/images/featured/love-letter-oolltxzj62902sdj.jpg")
+    center / cover no-repeat !important;
+}
+
+/* All pages: readable text and smooth appearance */
+.scene {
+  background-attachment: scroll !important;
+  background-position: center !important;
+  background-size: cover !important;
+}
+
+.story-card,
+.shayari-card,
+.letter,
+.proposal-message {
+  background: rgba(17, 8, 29, .78) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 220, 170, .5);
+}
+
+@media(max-width: 600px) {
+  .scene {
+    background-position: center !important;
+    background-size: cover !important;
+  }
+}
+
+/* ===== LAPTOP SCREEN FIT ===== */
+
+@media (min-width: 601px) and (max-height: 850px) {
+
+  .scene {
+    min-height: 100vh;
+    padding: 55px 20px 25px;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .scene h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    margin: 8px 0;
+  }
+
+  .scene h2 {
+    margin: 8px 0;
+  }
+
+  .scene p {
+    line-height: 1.6;
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+
+  .heart-big {
+    font-size: 52px;
+    margin: 8px;
+  }
+
+  .story-card,
+  .shayari-card,
+  .letter,
+  .proposal-message {
+    padding: 18px;
+    margin: 10px auto;
+  }
+
+  .main-btn,
+  .small-btn {
+    margin: 6px 4px;
+    padding: 10px 22px;
+  }
+
+  #scene4 .gallery-frame {
+    height: min(34vh, 280px);
+    min-height: 190px;
+    margin: 8px auto;
+  }
+
+  #scene4 {
+    padding-top: 55px;
+    padding-bottom: 25px;
+  }
+
+  .quote {
+    margin: 10px auto;
+  }
+
+  .proposal-grid {
+    margin: 10px auto;
+  }
+}
+
+/* ROMANTIC PROPOSAL PHOTOS */
+.proposal-photos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin: 22px auto;
+}
+
+.proposal-photos img {
+  width: 190px;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 2px solid rgba(255, 215, 150, 0.8);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.proposal-photos img:hover {
+  transform: scale(1.06);
+}
+
+/* FINAL PROPOSAL */
+.final-proposal {
+  max-width: 650px;
+  margin: 22px auto;
+  padding: 18px;
+  border: 1px solid rgba(255, 215, 150, 0.55);
+  border-radius: 18px;
+  background: rgba(20, 10, 35, 0.55);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.final-proposal h2 {
+  color: #ffd98e;
+  margin-bottom: 10px;
+}
+
+.final-proposal p {
+  line-height: 1.6;
+}
+
+#yesMessage {
+  color: #ffd98e;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .proposal-photos {
+    gap: 12px;
+  }
+
+  .proposal-photos img {
+    width: 42%;
+    height: 115px;
+  }
+
+  .final-proposal {
+    padding: 14px;
+    margin: 15px auto;
+  }
+}
+
+/* NEW YEAR 2027 CELEBRATION */
+#scene8 .year {
+  font-size: clamp(65px, 12vw, 115px);
+  font-weight: 900;
+  letter-spacing: 8px;
+  color: #ffd98e;
+  text-shadow:
+    0 0 12px rgba(255, 215, 130, 0.8),
+    0 0 35px rgba(255, 160, 70, 0.6);
+  margin: 10px 0;
+}
+
+.newyear-intro {
+  max-width: 620px;
+  margin: 0 auto 18px;
+  line-height: 1.7;
+}
+
+.newyear-photo {
+  width: min(520px, 90%);
+  height: 180px;
+  margin: 18px auto;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 215, 150, 0.7);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.newyear-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.newyear-message {
+  max-width: 600px;
+  margin: 18px auto;
+  padding: 16px 20px;
+  border-radius: 18px;
+  background: rgba(25, 10, 40, 0.65);
+  border: 1px solid rgba(255, 215, 150, 0.45);
+}
+
+.newyear-message h2 {
+  color: #ffd98e;
+  margin-bottom: 10px;
+}
+
+.newyear-message p {
+  line-height: 1.6;
+}
+
+#scene8 .small-btn {
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  .newyear-photo {
+    height: 140px;
+  }
+
+  .newyear-message {
+    padding: 13px;
+  }
+
+  #scene8 .year {
+    letter-spacing: 4px;
+  }
+}
+
+/* FINAL LOVE LETTER DESIGN */
+#scene9 .letter-icon {
+  font-size: 48px;
+  margin: 8px 0;
+  filter: drop-shadow(0 0 12px rgba(255, 190, 210, 0.6));
+}
+
+#scene9 .letter-subtitle {
+  color: #f5d6df;
+  font-style: italic;
+  margin: 10px auto 20px;
+}
+
+#scene9 .letter {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 28px 32px;
+  text-align: left;
+  line-height: 1.8;
+  color: #fff0e8;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 245, 235, 0.13),
+    rgba(90, 35, 65, 0.45)
+  );
+  border: 1px solid rgba(255, 215, 150, 0.65);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+#scene9 .letter-greeting {
+  color: #ffd98e;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+#scene9 .letter p {
+  margin-bottom: 14px;
+}
+
+#scene9 .letter-highlight {
+  color: #ffd98e;
+  font-weight: bold;
+  text-align: center;
+  font-size: 18px;
+}
+
+#scene9 .signature {
+  text-align: right;
+  color: #ffd98e;
+  font-family: cursive;
+  font-size: 19px;
+  margin-top: 25px;
+}
+
+#scene9 .ending-line {
+  color: #ffd98e;
+  margin: 15px auto;
+  text-shadow: 0 0 15px rgba(255, 190, 100, 0.4);
+}
+
+@media (max-width: 600px) {
+  #scene9 .letter {
+    padding: 20px;
+    font-size: 14px;
+  }
+
+  #scene9 .letter-icon {
+    font-size: 38px;
+  }
+}
+
+/* ROMANTIC MUSIC PLAYER */
+.music-player {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 1000;
+  width: 245px;
+  padding: 13px;
+  border-radius: 18px;
+  background: rgba(25, 10, 35, 0.88);
+  border: 1px solid rgba(255, 215, 150, 0.65);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  color: white;
+}
+
+.music-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.music-icon {
+  font-size: 27px;
+}
+
+.music-info h3 {
+  color: #ffd98e;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+
+.music-info p {
+  font-size: 11px;
+  margin: 0;
+  color: #f5d6df;
+}
+
+.music-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 12px 0;
+}
+
+.music-controls button {
+  border: none;
+  color: #ffd98e;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.music-controls button:hover {
+  background: rgba(255, 215, 150, 0.25);
+  transform: scale(1.08);
+}
+
+#musicToggle {
+  background: #a83264;
+  color: white;
+  width: 42px;
+  height: 42px;
+}
+
+.music-player .progress {
+  height: 4px;
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.music-player #progressBar {
+  height: 100%;
+  width: 0%;
+  background: #ffd98e;
+  transition: width 0.2s linear;
+}
+
+@media(max-width:600px) {
+  .music-player {
+    top: 8px;
+    right: 8px;
+    width: 205px;
+    padding: 9px;
+  }
+}
+
+/* CINEMATIC BOTTOM MUSIC PLAYER */
+.music-player {
+  position: fixed;
+  top: auto;
+  right: auto;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+
+  width: 340px;
+  max-width: calc(100% - 30px);
+  padding: 10px 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  background: rgba(25, 10, 35, 0.82);
+  border: 1px solid rgba(255, 215, 150, 0.55);
+  border-radius: 50px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+.music-info {
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+}
+
+.music-icon {
+  font-size: 23px;
+}
+
+.music-info h3 {
+  font-size: 12px;
+}
+
+.music-info p {
+  font-size: 10px;
+}
+
+.music-controls {
+  flex-shrink: 0;
+  gap: 8px;
+  margin: 0;
+}
+
+.music-controls button {
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+}
+
+#musicToggle {
+  width: 36px;
+  height: 36px;
+}
+
+.music-player .progress {
+  display: none;
+}
+
+@media(max-width:600px) {
+  .music-player {
+    bottom: 12px;
+    padding: 8px 12px;
+    width: 310px;
+  }
+}
+
+/* CENTER MUSIC PLAYER - NAVIGATION SPACE */
+.music-player {
+  position: fixed;
+  left: 50%;
+  right: auto;
+  top: auto;
+  bottom: 85px;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+@media(max-width:600px) {
+  .music-player {
+    bottom: 75px;
+  }
+}
+
+/* ALLOW PAGE SCROLLING */
+html, body {
+  overflow-y: auto !important;
+  height: auto;
+}
+
+.scene {
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+  padding-bottom: 120px;
+}
+
+/* MUSIC PLAYER CENTER BOTTOM */
+.music-player {
+  position: fixed;
+  left: 50%;
+  right: auto;
+  top: auto;
+  bottom: 15px;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+/* GRAND ROMANTIC FIREWORKS ANIMATION */
+
+#fireworks {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.grand-spark {
+  position: absolute;
+  font-size: 19px;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px currentColor);
+  animation: grandExplosion 2.5s ease-out forwards;
+}
+
+@keyframes grandExplosion {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(
+      calc(-50% + var(--x)),
+      calc(-50% + var(--y))
+    ) scale(1.5) rotate(180deg);
+  }
+}
+
+.love-confetti {
+  position: absolute;
+  top: -30px;
+  font-size: 20px;
+  filter: drop-shadow(0 0 8px currentColor);
+  animation: romanticRain 4s ease-in forwards;
+}
+
+@keyframes romanticRain {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px) rotate(0deg);
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(110vh) rotate(720deg);
+  }
+}
+
+/* GALLERY PAGE - NEXT BUTTON SPACE FIX */
+#scene4 {
+  padding-bottom: 200px !important;
+}
+
+#scene4 > button:last-child {
+  margin-bottom: 35px;
+}
+
+@media(max-width:600px) {
+  #scene4 {
+    padding-bottom: 220px !important;
+  }
+}
+
+/* SPECIAL PROMISE TEXT */
+.promise-title {
+  font-size: 34px !important;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.promise-text {
+  font-size: 19px !important;
+  line-height: 1.9;
+  white-space: pre-line;
+  max-width: 850px;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  .promise-title {
+    font-size: 27px !important;
+  }
+
+  .promise-text {
+    font-size: 16px !important;
+    line-height: 1.8;
+  }
+}
+
+/* ROMANTIC OPENING GATE */
+.love-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at center, #5b173b 0%, #210d1a 55%, #08030a 100%);
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.gate-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  padding: 25px;
+  max-width: 600px;
+  color: #fff2df;
+}
+
+.gate-heart {
+  color: #ffd477;
+  font-size: 65px;
+  animation: gateHeartbeat 1.5s infinite;
+  text-shadow: 0 0 25px #ffb6c1;
+}
+
+.gate-small {
+  color: #e9c47a;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.gate-content h1 {
+  color: #ffe0a0;
+  font-size: clamp(32px, 6vw, 55px);
+  margin: 15px 0;
+  text-shadow: 0 0 20px #c98c4a;
+}
+
+.gate-message {
+  color: #ffe5ee;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.gate-open-btn {
+  margin-top: 25px;
+  padding: 15px 30px;
+  border: 1px solid #ffdc91;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #a66b36, #f5d58c, #9c572c);
+  color: #351323;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 0 25px #d9a64e66;
+}
+
+.gate-bottom {
+  margin-top: 25px;
+  color: #e8c99a;
+  font-size: 13px;
+}
+
+.gate-doors {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.gate-door {
+  width: 50%;
+  height: 100%;
+  background:
+    radial-gradient(circle at center, #8b4d35, #421b29 65%, #1b0915);
+  border: 5px solid #d6a85b;
+  box-shadow: inset 0 0 35px #f7d28a55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 2s cubic-bezier(.7, 0, .2, 1);
+}
+
+.gate-door span {
+  color: #f9d98d;
+  font-size: 55px;
+  text-shadow: 0 0 20px gold;
+}
+
+.gate-left {
+  border-right: 3px solid #f8d78d;
+}
+
+.gate-right {
+  border-left: 3px solid #f8d78d;
+}
+
+.love-gate.open .gate-left {
+  transform: translateX(-100%);
+}
+
+.love-gate.open .gate-right {
+  transform: translateX(100%);
+}
+
+.love-gate.open .gate-content {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+.love-gate.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@keyframes gateHeartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@media(max-width: 600px) {
+  .gate-message {
+    font-size: 15px;
+  }
+
+  .gate-open-btn {
+    padding: 13px 23px;
+  }
+}
+
+/* ===== ROYAL PALACE LOVE GATE ===== */
+
+.love-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, #4b1b30 0%, #180817 65%, #050208 100%);
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.royal-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, #552139 0%, #1d0b1c 75%);
+}
+
+/* Golden palace arch */
+.royal-arch {
+  position: absolute;
+  top: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(650px, 85%);
+  height: 125px;
+  z-index: 5;
+  border: 5px solid #e9b95c;
+  border-radius: 180px 180px 15px 15px;
+  background: linear-gradient(135deg, #54202c, #170914);
+  box-shadow: 0 0 30px #ffcb65, inset 0 0 25px #d99a3c;
+  text-align: center;
+}
+
+.crown {
+  color: #ffdb83;
+  font-size: 45px;
+  margin-top: -25px;
+  text-shadow: 0 0 20px gold;
+}
+
+.arch-title {
+  color: #ffe4a0;
+  font-size: clamp(18px, 3vw, 28px);
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px gold;
+}
+
+/* Royal pillars */
+.royal-pillars {
+  position: absolute;
+  inset: 12% 4% 7%;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.pillar {
+  width: clamp(35px, 7vw, 85px);
+  height: 100%;
+  border: 4px solid #f3c66e;
+  border-radius: 18px;
+  background: linear-gradient(90deg, #6d351d, #f4c66a, #78401f);
+  box-shadow: 0 0 25px #f5c56b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  font-size: clamp(20px, 4vw, 40px);
+}
+
+.pillar-rose {
+  filter: drop-shadow(0 0 8px red);
+}
+
+/* Decorative double doors */
+.gate-doors {
+  position: absolute;
+  inset: 19% 13% 8%;
+  display: flex;
+  z-index: 2;
+  perspective: 1200px;
+}
+
+.gate-door {
+  width: 50%;
+  height: 100%;
+  position: relative;
+  border: 5px solid #e5b454;
+  background:
+    radial-gradient(circle, #71302d, #3b1427 70%, #1d0918);
+  box-shadow:
+    inset 0 0 25px #ffd77b,
+    inset 0 0 0 8px #6e3a21,
+    0 0 20px #e9b95c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  transition: transform 2s cubic-bezier(.7, 0, .2, 1);
+}
+
+.gate-left {
+  transform-origin: left center;
+}
+
+.gate-right {
+  transform-origin: right center;
+}
+
+.door-heart {
+  color: #ffd477;
+  font-size: clamp(40px, 8vw, 85px);
+  text-shadow: 0 0 25px gold;
+}
+
+.door-ornament {
+  color: #f5cf7c;
+  font-size: clamp(22px, 4vw, 40px);
+  margin: 20px;
+}
+
+.door-design {
+  color: #e7b75b;
+  font-size: 70px;
+}
+
+.love-gate.open .gate-left {
+  transform: translateX(-100%) rotateY(-65deg);
+}
+
+.love-gate.open .gate-right {
+  transform: translateX(100%) rotateY(65deg);
+}
+
+/* Red roses */
+.gate-roses {
+  position: absolute;
+  z-index: 6;
+  top: 38%;
+  font-size: clamp(20px, 4vw, 45px);
+  line-height: 1.6;
+  filter: drop-shadow(0 0 12px red);
+}
+
+.left-roses {
+  left: 1%;
+}
+
+.right-roses {
+  right: 1%;
+}
+
+/* Romantic center message */
+.gate-content {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(460px, 76%);
+  padding: 25px 20px;
+  text-align: center;
+  border: 2px solid #e7b85c;
+  border-radius: 25px;
+  background: rgba(35, 10, 25, 0.94);
+  box-shadow: 0 0 35px #e9ad4f88;
+  color: #fff0d5;
+  transition: opacity 0.7s ease;
+}
+
+.gate-heart {
+  color: #ffcf75;
+  font-size: 55px;
+  animation: gateHeartbeat 1.5s infinite;
+  text-shadow: 0 0 25px #ff557d;
+}
+
+.gate-small {
+  color: #f2c76d;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+.gate-content h1 {
+  color: #ffe1a0;
+  font-size: clamp(25px, 5vw, 40px);
+  margin: 12px 0;
+  text-shadow: 0 0 15px #d99c39;
+}
+
+.gate-message {
+  color: #ffebdd;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.gate-open-btn {
+  margin-top: 18px;
+  padding: 14px 25px;
+  border: 2px solid #ffe09a;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #a65a27, #ffe09a, #a65a27);
+  color: #401327;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 25px #ffd16c;
+  animation: gateGlow 2s infinite;
+}
+
+.gate-bottom {
+  color: #f4d29a;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.love-gate.open .gate-content {
+  opacity: 0;
+}
+
+.love-gate.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@keyframes gateHeartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@keyframes gateGlow {
+  0%, 100% { box-shadow: 0 0 15px #ffd16c; }
+  50% { box-shadow: 0 0 35px #ffdf91; }
+}
+
+/* Mobile screen */
+@media(max-width: 600px) {
+  .royal-arch {
+    height: 95px;
+    top: 5%;
+  }
+
+  .gate-doors {
+    inset: 20% 9% 8%;
+  }
+
+  .gate-content {
+    width: 78%;
+    padding: 18px 12px;
+  }
+
+  .gate-message {
+    font-size: 13px;
+  }
+
+  .gate-roses {
+    font-size: 18px;
+  }
+
+  .pillar {
+    width: 25px;
+  }
+}
+
+/* GOLDEN SPARKLES AND FALLING ROSE PETALS */
+
+.romantic-particle {
+  position: fixed;
+  top: -50px;
+  z-index: 100001;
+  pointer-events: none;
+  animation: romanticFall linear forwards;
+  text-shadow: 0 0 12px gold;
+}
+
+@keyframes romanticFall {
+  0% {
+    transform: translateY(-50px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
